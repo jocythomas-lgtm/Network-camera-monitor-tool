@@ -22,7 +22,7 @@ Prerequisites
 Installation
 
 1. Clone the repository:bash
-git clone https://github.com/YOUR-USERNAME/Network-camera-monitor-tool.git
+git clone https://github.com/jocythomas-lgtm/Network-camera-monitor-tool.git
 cd Network-camera-monitor-tool
 Use code with caution.
 2. Install the required dependencies:bash
